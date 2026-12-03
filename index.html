@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>panihid</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; }
+    body { max-width: 900px; margin: 2rem auto; padding: 0 1rem; }
+    section { border: 1px solid #444; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+    .chip { display: inline-block; min-width: 3em; text-align: center; padding: .2em .4em; margin: 2px; border-radius: 4px; background: #333; }
+    .chip.on { background: #3a7; color: #000; }
+    textarea { width: 100%; font-family: monospace; min-height: 4em; }
+    .macro { display: grid; gap: .4rem; border-top: 1px solid #333; padding-top: .8rem; margin-top: .8rem; }
+    code { background: #333; padding: 0 .3em; border-radius: 3px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
